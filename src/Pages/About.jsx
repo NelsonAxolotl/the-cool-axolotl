@@ -29,7 +29,7 @@ export default function About() {
         "Modern, responsive and efficient websites built with React, JavaScript and Vue.js, combining clean design with smooth and intuitive user experiences.",
       customTitle: "CUSTOM PROJECTS",
       custom:
-        "Showcase websites, portfolios, blogs and online stores tailored to each project.",
+        "Showcase websites, portfolios and blogs tailored to each project.",
       maintenanceTitle: "SUPPORT & MAINTENANCE",
       maintenance:
         "Website maintenance, updates and ongoing improvements to keep your website running smoothly and evolving over time.",
@@ -66,8 +66,7 @@ export default function About() {
       development:
         "Des sites web modernes, responsives et performants, développés avec React, JavaScript et Vue.js, alliant design soigné et expériences utilisateur fluides et intuitives.",
       customTitle: "PROJETS SUR MESURE",
-      custom:
-        "Sites vitrines, portfolios, blogs et boutiques en ligne adaptés à chaque projet.",
+      custom: "Sites vitrines, portfolios et blogs adaptés à chaque projet.",
       maintenanceTitle: "SUIVI & MAINTENANCE",
       maintenance:
         "Maintenance, mises à jour et améliorations pour assurer le bon fonctionnement de votre site et le faire évoluer dans le temps.",
@@ -91,7 +90,14 @@ export default function About() {
         <div className="about-hero">
           {/* PHOTO */}
           <div className="about-photo">
-            <img src="/nelson.webp" alt="Looking out over the mountains" loading="lazy" decoding="async" width="1200" height="900" />
+            <img
+              src="/nelson.webp"
+              alt="Looking out over the mountains"
+              loading="lazy"
+              decoding="async"
+              width="1200"
+              height="900"
+            />
           </div>
 
           {/* TITLE */}
@@ -118,7 +124,14 @@ export default function About() {
             </article>
 
             <div className="journey-photo">
-              <img src="/nels.webp" alt="Nelson working backstage" loading="lazy" decoding="async" width="1000" height="669" />
+              <img
+                src="/nels.webp"
+                alt="Nelson working backstage"
+                loading="lazy"
+                decoding="async"
+                width="1000"
+                height="669"
+              />
             </div>
           </div>
 
@@ -156,7 +169,14 @@ export default function About() {
             </article>
 
             <div className="services-photo">
-              <img src="/crea.webp" alt="Web design and creative workspace" loading="lazy" decoding="async" width="1400" height="788" />
+              <img
+                src="/crea.webp"
+                alt="Web design and creative workspace"
+                loading="lazy"
+                decoding="async"
+                width="1400"
+                height="788"
+              />
             </div>
           </div>
 

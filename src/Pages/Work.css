@@ -626,7 +626,7 @@
 
   .work-grid {
     grid-template-columns: 1fr;
-    row-gap: 0;
+    row-gap: 10px;
     margin-top: 50px;
   }
 

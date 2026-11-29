@@ -62,7 +62,7 @@
   max-width: 820px;
   color: #aaa;
   font-size: 17px;
-  line-height: 1.9;
+  line-height: 1.6;
   margin-bottom: 30px;
   text-align: justify;
 }
@@ -153,6 +153,7 @@
 
   .privacy-section p {
     font-size: 12px;
+    max-width: 500px;
   }
 
   .privacy-back {
