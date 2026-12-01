@@ -181,15 +181,28 @@ export default function About() {
           </div>
 
           {/* MY APPROACH */}
-          <article className="about-block">
-            <p className="about-label">{t.approachLabel}</p>
-            <h3>
-              {t.approachStart}
-              <span className="about-gradient">{t.approachGradient}</span>
-            </h3>
-            <p>{t.approachFirst}</p>
-            <p>{t.approachSecond}</p>
-          </article>
+          <div className="journey-layout">
+            <article className="about-block">
+              <p className="about-label">{t.approachLabel}</p>
+              <h3>
+                {t.approachStart}
+                <span className="about-gradient">{t.approachGradient}</span>
+              </h3>
+              <p>{t.approachFirst}</p>
+              <p>{t.approachSecond}</p>
+            </article>
+
+            <div className="approach-photo">
+              <img
+                src="/afterwork.webp"
+                alt="Creative workspace reflecting a personal approach to web design"
+                loading="lazy"
+                decoding="async"
+                width="1400"
+                height="714"
+              />
+            </div>
+          </div>
         </div>
       </div>
     </section>
